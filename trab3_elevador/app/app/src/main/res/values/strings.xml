@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Elevador</string>
+
+    <string name="broker_connecting">Conectando ao broker…</string>
+    <string name="broker_connected">Conectado ao broker</string>
+    <string name="broker_reconnecting">Conexão com o broker perdida. Nova tentativa em %1$d s (tentativa %2$d)</string>
+
+    <string name="elevator_unknown">Elevador: aguardando estado</string>
+    <string name="elevator_online">Elevador online</string>
+    <string name="elevator_offline">Elevador offline</string>
+    <string name="elevator_no_heartbeat">Elevador sem sinal há mais de 15 s</string>
+
+    <string name="floor_0">Térreo</string>
+    <string name="floor_1">1º andar</string>
+
+    <string name="state_unavailable">Estado indisponível</string>
+    <string name="state_waiting">Aguardando estado do elevador</string>
+    <string name="state_starting">Elevador iniciando</string>
+    <string name="state_error">Elevador com erro</string>
+    <string name="state_stopped_at">Parado no %1$s</string>
+    <string name="state_going_up">Subindo para o 1º andar</string>
+    <string name="state_going_down">Descendo para o Térreo</string>
+    <string name="state_moving">Em movimento</string>
+
+    <string name="origin_none">Origem: —</string>
+    <string name="origin_app">Origem: pelo app</string>
+    <string name="origin_button">Origem: pelo botão</string>
+
+    <string name="call_none">Nenhuma chamada enviada</string>
+    <string name="call_waiting">Chamada ao %1$s enviada. Aguardando resposta…</string>
+    <string name="call_accepted">Chamada ao %1$s aceita</string>
+    <string name="call_already_there">Chamada recusada: elevador já está no %1$s</string>
+    <string name="call_busy">Chamada recusada: elevador em deslocamento</string>
+    <string name="call_invalid">Chamada recusada: requisição inválida</string>
+    <string name="call_unavailable">Chamada recusada: elevador indisponível</string>
+    <string name="call_no_response">Sem resposta do elevador</string>
+    <string name="call_send_failed">Não foi possível enviar a chamada</string>
+
+    <string name="call_floor_0">Chamar Térreo</string>
+    <string name="call_floor_1">Chamar 1º andar</string>
+</resources>
